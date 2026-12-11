@@ -8,3 +8,6 @@ Hi, I'm Angelo. I'm learning software development.
 
 ## Goals
 - Build a project every week
+
+## Skills
+- Know Java well
