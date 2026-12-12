@@ -3,12 +3,17 @@ body{
 }
 
 h1{
-    color: #333;
-    text-align: center;
+    color: #000000;
+   
+}
+
+h2{
+    color: #000000;
+    line-height: 1.5;
 }
 
 p{
     font-size: 16px;
-    line-height: 1.5;
-    color: #666;
+    line-height: .5;
+    color: #141414;
 }
