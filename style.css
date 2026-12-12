@@ -1,5 +1,12 @@
-body{
-    background-color: #f0f0f0;
+
+   
+
+
+body {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
 }
 
 h1{
@@ -14,6 +21,13 @@ h2{
 
 p{
     font-size: 16px;
-    line-height: .5;
+    line-height: 1.5;
     color: #141414;
 }
+
+ul{
+    list-style-type: disc;
+    padding-left: 20px;
+    color: #141414;
+}
+
