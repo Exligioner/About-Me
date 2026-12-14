@@ -87,3 +87,17 @@ html {
 [id] {
     scroll-margin-top: 70px;      
 }
+
+body.dark {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+}
+
+body.dark h1,
+body.dark h2 {
+    color: #ffffff;
+}
+
+body.dark p {
+    color: #e0e0e0;
+}
