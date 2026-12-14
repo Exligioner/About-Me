@@ -25,13 +25,13 @@ h2{
 p{
     font-size: 16px;
     line-height: 1.5;
-    color: #141414;
+    color: #000000;
 }
 
 ul{
     list-style-type: disc;
     padding-left: 20px;
-    color: #141414;
+    color: #000000;
 }
 
 .container {
@@ -94,7 +94,8 @@ body.dark {
 }
 
 body.dark h1,
-body.dark h2 {
+body.dark h2,
+body.dark ul {
     color: #ffffff;
 }
 
