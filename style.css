@@ -102,3 +102,17 @@ body.dark ul {
 body.dark p {
     color: #e0e0e0;
 }
+
+#home {
+    min-height: 1.2em;     
+}
+
+#home.typing::after {
+    content: "|";
+    margin-left: 2px;
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
