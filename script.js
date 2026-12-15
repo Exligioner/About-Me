@@ -10,3 +10,24 @@ btn.addEventListener("click", () => {
     const isDark = document.body.classList.contains("dark");
     localStorage.setItem("theme", isDark ? "dark" : "light");
 });
+
+const heading = document.getElementById("home");
+const fullText = heading.textContent.trim();   // "Hi, I am Angelo!"
+
+heading.setAttribute("aria-label", fullText);  // screen readers read the full text
+heading.textContent = "";
+heading.classList.add("typing");
+
+let i = 0;
+
+function typeNext() {
+    if (i < fullText.length) {
+        heading.textContent += fullText.charAt(i);
+        i++;
+        setTimeout(typeNext, 100);             // 100ms between letters
+    } else {
+        heading.classList.remove("typing");    // stop the cursor when done
+    }
+}
+
+typeNext();
