@@ -146,3 +146,34 @@ body.dark p {
 body.dark .card {
     border-color: #555;
 }
+
+#top-btn {
+    position: fixed;            
+    bottom: 20px;
+    right: 20px;
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background-color: #222;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    opacity: 0;                 
+    pointer-events: none;       
+    transition: opacity 0.3s, transform 0.2s;
+}
+
+#top-btn.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+#top-btn:hover {
+    transform: translateY(-3px);
+}
+
+body.dark #top-btn {
+    background-color: #f0f0f0;  /* otherwise it blends into the dark background */
+    color: #222;
+}
